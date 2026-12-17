@@ -3,7 +3,7 @@ from django.http import HttpResponse
 
 # Create your views here.
 def index_view(request):
-    return HttpResponse("This is the Home page.")
+    return render(request, 'website/index.html')
 
 def contact_view(request):
     return HttpResponse("This is the Contact page.")
