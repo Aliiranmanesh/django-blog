@@ -6,7 +6,7 @@ def index_view(request):
     return render(request, 'website/index.html')
 
 def contact_view(request):
-    return HttpResponse("This is the Contact page.")
+    return render(request, 'contact.html')
 
 def about_view(request):
-    return HttpResponse("This is the About page.")
+    return render(request, 'website/about.html')
